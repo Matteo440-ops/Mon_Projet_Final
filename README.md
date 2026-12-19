@@ -11,7 +11,7 @@ Organiser et versionner le développement de modules d'ingénierie.
 - Calcul d'une tension avec la loi d'Ohm (U = R x I)
 
 ## Technologies
-Python, Git, GitHub
+Python, AlgoBox, Git, GitHub
 
 ## Ouvrir et exécuter le projet
 Il faut avoir Python 3 et Git installés.
@@ -25,4 +25,5 @@ python src/main.py
 ## Organisation
 - `src/main.py` : script principal
 - `src/fonctions.py` : fonction de calcul
-- `src/calcul.algo` : le même calcul en pseudo-code
+- `src/calcul.alg` : le même calcul, à ouvrir dans AlgoBox puis « Tester »
+- `src/calcul.algo` : copie du même fichier, avec l'extension demandée
