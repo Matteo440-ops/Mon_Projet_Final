@@ -1,0 +1,9 @@
+﻿ALGORITHME calcul_tension
+VARIABLES
+    R, I, U : REELS
+DEBUT
+    R <- 12
+    I <- 0.5
+    U <- R * I
+    AFFICHER "Tension (V) : ", U
+FIN
